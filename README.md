@@ -24,7 +24,7 @@ An intelligent, data-driven Decision Support System (DSS) that provides personal
 
 ### 1. Clone the Repository
 
-git clone [https://github.com/masadabbas/ai-investment-dss.git](https://github.com/masadabbas/ai-investment-dss.git)
+git clone [https://github.com/Abdul-Jabbar311/ai-investment-dss.git](https://github.com/Abdul-Jabbar311/ai-investment-dss.git)
 cd ai-investment-dss
 
 ### 2. Configure the Python Backend
