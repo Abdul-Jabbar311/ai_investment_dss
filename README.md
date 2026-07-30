@@ -1,28 +1,38 @@
 # 📈 AI-Based Long-Term Investment Advisory System
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-blue?style=for-the-badge&logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=for-the-badge&logo=fastapi)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript)
-![HTML5/CSS3](https://img.shields.io/badge/HTML5%20%26%20CSS3-UI-E34F26?style=for-the-badge&logo=html5)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue?style=for-the-badge\&logo=python)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=for-the-badge\&logo=fastapi)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge\&logo=javascript)
+![HTML5/CSS3](https://img.shields.io/badge/HTML5%20%26%20CSS3-UI-E34F26?style=for-the-badge\&logo=html5)
 ![Machine Learning](https://img.shields.io/badge/AI-Optimization-FF6F00?style=for-the-badge)
 
-An intelligent, data-driven **Decision Support System (DSS)** that generates personalized long-term investment portfolios. The system analyzes live market data, evaluates user-defined risk profiles, and applies **Simulated Annealing** and **Hill Climbing** optimization algorithms to recommend an optimized capital allocation strategy.
+An intelligent, data-driven **Decision Support System (DSS)** that generates personalized long-term investment portfolios. The system analyzes live market data, evaluates user-defined risk profiles, and applies **Simulated Annealing** and **Hill Climbing** optimization algorithms to recommend optimized capital allocation strategies.
+
+---
+
+## 📂 Repository
+
+**GitHub Repository**
+
+https://github.com/Abdul-Jabbar311/ai_investment_dss
 
 ---
 
 ## ✨ Core Features
 
-- 📊 Live market data integration using **Yahoo Finance (yfinance)**.
-- ⚡ Smart daily CSV caching to reduce API requests and improve performance.
-- 🧠 Heuristic scoring based on:
-  - CAGR
-  - Volatility
-  - Stability
-  - Dividend Yield
-  - Liquidity
-- 📈 Portfolio optimization using **Simulated Annealing** and **Hill Climbing**.
-- 🌐 Interactive web dashboard built with HTML, CSS, and JavaScript.
-- ⚙️ REST API powered by FastAPI.
+* 📊 Live market data integration using **Yahoo Finance (yfinance)**.
+* ⚡ Smart daily CSV caching to reduce API requests and improve performance.
+* 🧠 Heuristic asset scoring based on:
+
+  * CAGR
+  * Volatility
+  * Stability
+  * Dividend Yield
+  * Liquidity
+* 📈 Portfolio optimization using **Simulated Annealing** and **Hill Climbing**.
+* 🌐 Responsive web dashboard built with **HTML5, CSS3, and JavaScript**.
+* ⚙️ RESTful API powered by **FastAPI**.
+* 📉 Personalized portfolio recommendations based on user investment preferences.
 
 ---
 
@@ -31,8 +41,8 @@ An intelligent, data-driven **Decision Support System (DSS)** that generates per
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Abdul-Jabbar311/ai-investment-dss.git
-cd ai-investment-dss
+git clone https://github.com/Abdul-Jabbar311/ai_investment_dss.git
+cd ai_investment_dss
 ```
 
 ---
@@ -43,13 +53,13 @@ cd ai-investment-dss
 python -m venv venv
 ```
 
-#### Windows
+### Windows
 
 ```bash
 venv\Scripts\activate
 ```
 
-#### macOS / Linux
+### macOS / Linux
 
 ```bash
 source venv/bin/activate
@@ -57,7 +67,7 @@ source venv/bin/activate
 
 ---
 
-### 3. Install Dependencies
+### 3. Install Required Packages
 
 ```bash
 pip install -r requirements.txt
@@ -65,16 +75,16 @@ pip install -r requirements.txt
 
 ---
 
-### 4. Run the FastAPI Backend
+### 4. Start the FastAPI Backend
 
 ```bash
 uvicorn api:app --reload
 ```
 
-The API will be available at:
+The backend will be available at:
 
-- **Base URL:** http://127.0.0.1:8000
-- **Swagger Documentation:** http://127.0.0.1:8000/docs
+* **Base URL:** http://127.0.0.1:8000
+* **Swagger Documentation:** http://127.0.0.1:8000/docs
 
 ---
 
@@ -82,11 +92,10 @@ The API will be available at:
 
 1. Open the project in **Visual Studio Code**.
 2. Install the **Live Server** extension.
-3. Open the `frontend` folder.
-4. Right-click **index.html**.
-5. Select **Open with Live Server**.
+3. Navigate to the `frontend` directory.
+4. Open **index.html** using **Live Server**.
 
-The frontend will open at:
+The application will launch at:
 
 ```text
 http://127.0.0.1:5500
@@ -98,43 +107,50 @@ http://127.0.0.1:5500
 
 ### Backend
 
-- Python
-- FastAPI
-- Uvicorn
+* Python
+* FastAPI
+* Uvicorn
 
 ### Data Processing
 
-- Pandas
-- NumPy
-- yfinance
+* Pandas
+* NumPy
+* yfinance
 
 ### Machine Learning & Optimization
 
-- Scikit-learn
-- Simulated Annealing
-- Hill Climbing
+* Scikit-learn
+* Simulated Annealing
+* Hill Climbing
 
 ### Frontend
 
-- HTML5
-- CSS3
-- JavaScript (ES6)
+* HTML5
+* CSS3
+* JavaScript (ES6)
 
 ---
 
 ## 🔒 API Endpoints
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/` | Health Check |
-| POST | `/api/run-pipeline` | Executes the investment pipeline and returns optimized portfolio allocations |
+| Method |       Endpoint      | Description                                                                      |
+| :----: | :-----------------: | -------------------------------------------------------------------------------- |
+|   GET  |         `/`         | Health Check                                                                     |
+|  POST  | `/api/run-pipeline` | Executes the investment pipeline and returns optimized portfolio recommendations |
 
-The POST endpoint accepts user investment constraints in JSON format and returns:
+### Request
 
-- Approved investment matrix
-- Portfolio weights
-- Capital allocation
-- Optimization results
+The API accepts user investment constraints in JSON format.
+
+### Response
+
+The API returns:
+
+* Approved investment matrix
+* Recommended portfolio
+* Capital allocation
+* Portfolio weights
+* Optimization results
 
 ---
 
@@ -142,17 +158,17 @@ The POST endpoint accepts user investment constraints in JSON format and returns
 
 ```mermaid
 graph TD
-    A([User Dashboard UI])
-    B(FastAPI Backend Endpoints)
-    C{Smart Data Cache}
-    D[(Local CSV Files)]
+    A([User Dashboard])
+    B(FastAPI Backend)
+    C{Smart Cache}
+    D[(Local CSV Storage)]
     E((Yahoo Finance API))
     F[Feature Engineering]
     G[Heuristic Scoring]
-    H[Simulated Annealing Optimizer]
+    H[Portfolio Optimizer]
     I([Optimized Portfolio])
 
-    A -->|Capital, Risk, Sector| B
+    A -->|Investment Details| B
     B --> C
     C -->|Cached Data| D
     C -->|Fetch Latest Data| E
@@ -176,3 +192,19 @@ graph TD
     class F,G,H logic
     class I result
 ```
+
+---
+
+## 👨‍💻 Author
+
+**Abdul Jabbar**
+
+Computer Science Student | AI & Full-Stack Development Enthusiast
+
+GitHub: https://github.com/Abdul-Jabbar311
+
+---
+
+## 📄 License
+
+This project is intended for **educational and research purposes**.
